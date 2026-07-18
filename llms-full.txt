@@ -1,0 +1,50 @@
+# Sondajespt — Volta Redonda
+
+> Geotechnical engineering services in Volta Redonda, Brasil.
+
+## Services
+- [Ancoragens](https://volta-redonda.sondajespt.org/ancoragens/)
+- [Cbr Viario](https://volta-redonda.sondajespt.org/cbr-viario/)
+- [Densidade Cone Areia](https://volta-redonda.sondajespt.org/densidade-cone-areia/)
+- [Ensaio Cpt](https://volta-redonda.sondajespt.org/ensaio-cpt/)
+- [Ensaio Placa Carga](https://volta-redonda.sondajespt.org/ensaio-placa-carga/)
+- [Escavacoes](https://volta-redonda.sondajespt.org/escavacoes/)
+- [Escavacoes Profundas](https://volta-redonda.sondajespt.org/escavacoes-profundas/)
+- [Estabilidade Taludes](https://volta-redonda.sondajespt.org/estabilidade-taludes/)
+- [Estacas](https://volta-redonda.sondajespt.org/estacas/)
+- [Fundacoes](https://volta-redonda.sondajespt.org/fundacoes/)
+- [Geofisica](https://volta-redonda.sondajespt.org/geofisica/)
+- [Geotecnia Viaria](https://volta-redonda.sondajespt.org/geotecnia-viaria/)
+- [Granulometria](https://volta-redonda.sondajespt.org/granulometria/)
+- [Injecoes](https://volta-redonda.sondajespt.org/injecoes/)
+- [Investigacao](https://volta-redonda.sondajespt.org/investigacao/)
+- [Isolamento Sismico](https://volta-redonda.sondajespt.org/isolamento-sismico/)
+- [Lab In Situ](https://volta-redonda.sondajespt.org/lab-in-situ/)
+- [Laboratorio](https://volta-redonda.sondajespt.org/laboratorio/)
+- [Limites Atterberg](https://volta-redonda.sondajespt.org/limites-atterberg/)
+- [Liquefacao](https://volta-redonda.sondajespt.org/liquefacao/)
+- [Masw](https://volta-redonda.sondajespt.org/masw/)
+- [Melhoramento](https://volta-redonda.sondajespt.org/melhoramento/)
+- [Microzoneamento Sismico](https://volta-redonda.sondajespt.org/microzoneamento-sismico/)
+- [Monitoramento Escavacoes](https://volta-redonda.sondajespt.org/monitoramento-escavacoes/)
+- [Muros Contencao](https://volta-redonda.sondajespt.org/muros-contencao/)
+- [Pavimento Flexivel](https://volta-redonda.sondajespt.org/pavimento-flexivel/)
+- [Pavimento Rigido](https://volta-redonda.sondajespt.org/pavimento-rigido/)
+- [Permeabilidade In Situ](https://volta-redonda.sondajespt.org/permeabilidade-in-situ/)
+- [Pocos Inspecao](https://volta-redonda.sondajespt.org/pocos-inspecao/)
+- [Radiers](https://volta-redonda.sondajespt.org/radiers/)
+- [Refracao Sismica](https://volta-redonda.sondajespt.org/refracao-sismica/)
+- [Resistividade](https://volta-redonda.sondajespt.org/resistividade/)
+- [Sapatas](https://volta-redonda.sondajespt.org/sapatas/)
+- [Sismica](https://volta-redonda.sondajespt.org/sismica/)
+- [Taludes](https://volta-redonda.sondajespt.org/taludes/)
+- [Triaxial](https://volta-redonda.sondajespt.org/triaxial/)
+- [Tuneis Solo Mole](https://volta-redonda.sondajespt.org/tuneis-solo-mole/)
+- [Vibrocompactacao](https://volta-redonda.sondajespt.org/vibrocompactacao/)
+
+## Contact
+- Website: https://volta-redonda.sondajespt.org/
+
+## About
+This site provides geotechnical engineering services in Volta Redonda, Brasil.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).

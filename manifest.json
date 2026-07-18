@@ -1,0 +1,15 @@
+{
+  "name": "Sondajespt",
+  "short_name": "Sondajespt",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#7C2D12",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
